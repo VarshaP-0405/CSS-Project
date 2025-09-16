@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Instruments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: url('https://png.pngtree.com/thumb_back/fh260/background/20210409/pngtree-pink-light-effect-gradient-music-background-image_602586.jpg') no-repeat;
+			background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #fff;
+            text-shadow: 3px 3px 10px rgba(255, 255, 255, 0.8);
+            font-size: 2.5em;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .instrument {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            margin: 20px 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .instrument:hover {
+            transform: scale(1.05);
+            box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        .instrument img {
+            width: 150px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .instrument img:hover {
+            transform: scale(1.2);
+        }
+        .info {
+            flex: 1;
+            padding: 0 20px;
+            text-align: left;
+            color: #5A2D0C;
+            font-size: 1.1em;
+        }
+        a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #DB7093;
+            transition: color 0.3s;
+        }
+        a:hover {
+            color: #5A2D0C;
+        }
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            align-items: center;
+            justify-content: center;
+        }
+        .modal img {
+            max-width: 80%;
+            max-height: 80%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        .modal:target {
+            display: flex;
+        }
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 30px;
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color:blue;">Welcome to the World of Musical Instruments</h1>
+    <div class="container">
+        <p style="color:blue ; font-size: 1.5em; text-shadow: 4px 4px 5px #ff55a3;">Music has been an integral part of human culture for centuries, and instruments play a crucial role in creating melodies and harmonies. Below are some fascinating musical instruments:</p>
+        
+        <div class="instrument">
+            <a href="#modal1"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTtRPcJubVSnjtYD0O_4D_JS1Orh2_Z0AtBQ&s" alt="Piano"></a>
+            <div class="info">
+                <h2>Piano</h2>
+                <p>The piano is a versatile instrument used in various music genres. It produces sound by striking strings with hammers.</p>
+                <a href="Piano_Intro_Page.html">Learn More</a>
+            </div>
+        </div>
+        
+        <div class="instrument">
+            <a href="#modal2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnCbtwLl1ejHgqCY3SXlbtzrnoz7D5PMEnDQ&s" alt="Oud"></a>
+            <div class="info">
+                <h2>Oud</h2>
+                <p>The oud is a pear-shaped stringed instrument commonly used in Middle Eastern music, known for its deep, warm sound.</p>
+                <a href="Oud_Intro_Page.html">Learn More</a>
+            </div>
+        </div>
+        
+        <div class="instrument">
+            <a href="#modal3"><img src="https://mrwallpaper.com/images/hd/divine-radiance-of-little-krishna-playing-flute-in-hd-fm8z7wc1vpu08spj.jpg" alt="Flute"></a>
+            <div class="info">
+                <h2>Flute</h2>
+                <p>The flute is a wind instrument that produces sound by blowing air against a sharp edge. It is one of the oldest known instruments.</p>
+                <a href="Flute_Intro_Page.html">Learn More</a>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div id="modal1" class="modal">
+        <a href="#" class="close">&times;</a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTtRPcJubVSnjtYD0O_4D_JS1Orh2_Z0AtBQ&s">
+    </div>
+    <div id="modal2" class="modal">
+        <a href="#" class="close">&times;</a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnCbtwLl1ejHgqCY3SXlbtzrnoz7D5PMEnDQ&s">
+    </div>
+    <div id="modal3" class="modal">
+        <a href="#" class="close">&times;</a>
+        <img src="https://mrwallpaper.com/images/hd/divine-radiance-of-little-krishna-playing-flute-in-hd-fm8z7wc1vpu08spj.jpg">
+    </div>
+	</div>
+	<a href="form_page.html">Go to Form Page</a>
+    </div>
+</body>
+</html>
